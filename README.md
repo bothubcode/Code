@@ -7,7 +7,7 @@ This repository publishes the builds. Download them from [Releases](https://gith
 ## Install in the terminal
 
 ```bash
-# macOS and Linux
+# macOS and Linux (on Alpine, first: apk add libstdc++ libgcc)
 curl -fsSL https://github.com/bothubcode/Code/releases/latest/download/install | bash
 
 # npm, Yarn or Bun, on any system
@@ -27,8 +27,16 @@ Then run `bothub-code` and connect your BotHub API key. Create a key at
 ## Desktop app
 
 Download the installer for your system from the
-[latest release](https://github.com/bothubcode/Code/releases/latest). The app is not signed yet, so Windows and macOS
-warn you when you first open it.
+[latest release](https://github.com/bothubcode/Code/releases/latest). The Mac app is signed and notarized by Apple, so
+it opens like any other app. The Windows installer is not signed yet, so Windows may warn you when you first run it:
+click More info, then Run anyway.
+
+If macOS says BotHub Code is damaged, which 1.0.2 and earlier do, install the latest version, or run this once in
+Terminal:
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/BotHub Code.app"
+```
 
 ## Links
 
