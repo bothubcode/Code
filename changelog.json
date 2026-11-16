@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "tag": "v1.0.3",
+      "highlights": [
+        {
+          "source": "desktop",
+          "title": "Opens on macOS",
+          "description": "The Mac app is signed and notarized by Apple, so it opens like any other app instead of being called damaged after a download."
+        }
+      ]
+    },
+    {
       "tag": "v1.0.2",
       "highlights": [
         {
