@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "tag": "v1.0.4",
+      "highlights": [
+        {
+          "source": "desktop, terminal",
+          "title": "Claude prompts are cached",
+          "description": "Requests to Claude models mark the prompt for caching, so each step of a session pays the cache price for what was already sent instead of the full price for the whole prompt."
+        },
+        {
+          "source": "desktop",
+          "title": "New app icon",
+          "description": "The app has a new icon: the BotHub robot in a coding headband."
+        }
+      ]
+    },
+    {
       "tag": "v1.0.3",
       "highlights": [
         {
